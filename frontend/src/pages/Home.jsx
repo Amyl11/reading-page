@@ -81,10 +81,10 @@ function Home() {
                 </section>
 
                 <List
-                    id="latest"
                     title="Mới cập nhật"
-                    stories={stories}
+
                     showPagination={false}
+                    rowsPerPage={4}
                 />
 
                 <HomeHighlights stories={stories} />
